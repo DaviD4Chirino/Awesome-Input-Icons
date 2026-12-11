@@ -1,43 +1,43 @@
-[gd_scene load_steps=3 format=3 uid="uid://cuhed17jgms48"]
+[gd_scene format=3 uid="uid://cuhed17jgms48"]
 
 [ext_resource type="Script" uid="uid://2xver6rxjvvu" path="res://addons/yard/editor_only/ui_scenes/components/color_editor.gd" id="1_4lnk3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4lnk3"]
-bg_color = Color(0.152, 0.1748, 0.2356, 1)
+bg_color = Color(0.12236, 0.12236, 0.12236, 1)
 
-[node name="ColorEditor" type="PanelContainer"]
+[node name="ColorEditor" type="PanelContainer" unique_id=1391599915]
 offset_right = 298.0
 offset_bottom = 572.0
 focus_mode = 1
 theme_override_styles/panel = SubResource("StyleBoxFlat_4lnk3")
 script = ExtResource("1_4lnk3")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1349701193]
 layout_mode = 2
 theme_override_constants/margin_left = 8
 theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 8
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=201222920]
 layout_mode = 2
 size_flags_horizontal = 0
 
-[node name="ColorPicker" type="ColorPicker" parent="MarginContainer/VBoxContainer"]
+[node name="ColorPicker" type="ColorPicker" parent="MarginContainer/VBoxContainer" unique_id=242680577]
 unique_name_in_owner = true
 layout_mode = 2
 deferred_mode = true
 presets_visible = false
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=415981301]
 layout_mode = 2
 
-[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1360650776]
 unique_name_in_owner = true
 layout_mode = 2
 text = "  Cancel  "
 
-[node name="SelectButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="SelectButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=931872260]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 10

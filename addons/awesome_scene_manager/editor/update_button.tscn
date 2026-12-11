@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dyjaccwiosvwq"]
+[gd_scene format=3 uid="uid://dyjaccwiosvwq"]
 
-[ext_resource type="Script" path="res://addons/awesome_scene_manager/editor/update_button.gd" id="1_n2nq1"]
+[ext_resource type="Script" uid="uid://dnew7kymw8k8e" path="res://addons/awesome_scene_manager/editor/update_button.gd" id="1_n2nq1"]
 [ext_resource type="PackedScene" uid="uid://bsl6du60suv5q" path="res://addons/awesome_scene_manager/editor/download_update.tscn" id="2_f5yit"]
 
-[node name="UpdateButton" type="Button" node_paths=PackedStringArray("http_request", "download_dialog", "update_failed_dialog", "download_update_panel")]
+[node name="UpdateButton" type="Button" unique_id=1369860233 node_paths=PackedStringArray("http_request", "download_dialog", "update_failed_dialog", "download_update_panel")]
 visible = false
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,30 +21,30 @@ download_dialog = NodePath("DownloadDialog")
 update_failed_dialog = NodePath("UpdateFailedDialog")
 download_update_panel = NodePath("DownloadDialog/DownloadUpdate")
 
-[node name="HTTPRequest" type="HTTPRequest" parent="."]
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=165243532]
 
-[node name="DownloadDialog" type="AcceptDialog" parent="."]
+[node name="DownloadDialog" type="AcceptDialog" parent="." unique_id=609430377]
 title = ""
 size = Vector2i(300, 250)
 ok_button_text = "Close"
 
-[node name="DownloadUpdate" parent="DownloadDialog" instance=ExtResource("2_f5yit")]
+[node name="DownloadUpdate" parent="DownloadDialog" unique_id=274004818 instance=ExtResource("2_f5yit")]
 offset_left = -142.0
 offset_top = 8.0
 offset_right = 142.0
 offset_bottom = 201.0
 addon_name = "awesome_scene_manager"
 
-[node name="UpdateFailedDialog" type="AcceptDialog" parent="."]
+[node name="UpdateFailedDialog" type="AcceptDialog" parent="." unique_id=254616321]
 position = Vector2i(0, 36)
 size = Vector2i(151, 100)
 dialog_text = "The update failed"
 
-[node name="UpdateSuccess" type="AcceptDialog" parent="."]
+[node name="UpdateSuccess" type="AcceptDialog" parent="." unique_id=1416852868]
 title = ""
 position = Vector2i(0, 36)
 size = Vector2i(215, 100)
 ok_button_text = "Accept"
 dialog_text = "All the files are up to date"
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1969212461]

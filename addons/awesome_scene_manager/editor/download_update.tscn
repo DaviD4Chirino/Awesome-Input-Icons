@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://bsl6du60suv5q"]
+[gd_scene format=3 uid="uid://bsl6du60suv5q"]
 
-[ext_resource type="Script" path="res://addons/awesome_scene_manager/editor/download_update.gd" id="1_iatpf"]
+[ext_resource type="Script" uid="uid://bg48v3iuvnrxc" path="res://addons/awesome_scene_manager/editor/download_update.gd" id="1_iatpf"]
 [ext_resource type="Texture2D" uid="uid://671dgkmms71u" path="res://addons/awesome_scene_manager/plugin_icon_800x800.png" id="2_er6hc"]
 
-[node name="DownloadUpdate" type="Control" node_paths=PackedStringArray("http_request", "label", "download_button", "release_notes_button")]
+[node name="DownloadUpdate" type="Control" unique_id=1656842052 node_paths=PackedStringArray("http_request", "label", "download_button", "release_notes_button")]
 layout_mode = 3
 anchors_preset = 5
 anchor_left = 0.5
@@ -17,9 +17,9 @@ label = NodePath("VBoxContainer/Version")
 download_button = NodePath("VBoxContainer/CenterContainer/DownloadButton")
 release_notes_button = NodePath("VBoxContainer/CenterContainer2/LinkButton")
 
-[node name="HTTPRequest" type="HTTPRequest" parent="."]
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1455546144]
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1056153520]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -31,30 +31,30 @@ grow_horizontal = 2
 theme_override_constants/separation = 5
 alignment = 1
 
-[node name="Icon" type="TextureRect" parent="VBoxContainer"]
+[node name="Icon" type="TextureRect" parent="VBoxContainer" unique_id=165374258]
 custom_minimum_size = Vector2(50, 100)
 layout_mode = 2
 texture = ExtResource("2_er6hc")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="Version" type="Label" parent="VBoxContainer"]
+[node name="Version" type="Label" parent="VBoxContainer" unique_id=1412212937]
 unique_name_in_owner = true
 layout_mode = 2
 text = "v1.2.3 available for download"
 
-[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=1278323163]
 layout_mode = 2
 
-[node name="DownloadButton" type="Button" parent="VBoxContainer/CenterContainer"]
+[node name="DownloadButton" type="Button" parent="VBoxContainer/CenterContainer" unique_id=1398099870]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Download and install update"
 
-[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer"]
+[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer" unique_id=1112261750]
 layout_mode = 2
 
-[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer2"]
+[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer2" unique_id=225754095]
 layout_mode = 2
 text = "Read release notes..."
 uri = "https://github.com/DaviD4Chirino/Awesome-Input-Icons/releases"

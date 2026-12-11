@@ -17,7 +17,7 @@ func _input(event):
 	var is_mouse_input := is_correct_mouse_input(event)
 
 	if (is_key_event and event.is_pressed()) or (is_joypad_input or is_mouse_input):
-		var texture := InputIcon.get_icon_by_event(event)
+		var texture: Texture2D = InputIcon.get_icon_by_event(event)
 		_update_texture(texture)
 
 

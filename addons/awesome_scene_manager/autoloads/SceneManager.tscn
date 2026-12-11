@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://qqwbbbaurvfj"]
+[gd_scene format=3 uid="uid://qqwbbbaurvfj"]
 
-[ext_resource type="Script" path="res://addons/awesome_scene_manager/autoloads/SceneManager.gd" id="1_xq8nf"]
+[ext_resource type="Script" uid="uid://sqimgdtw4qq3" path="res://addons/awesome_scene_manager/autoloads/SceneManager.gd" id="1_xq8nf"]
 
 [sub_resource type="Animation" id="Animation_s6vra"]
 length = 0.001
@@ -61,23 +61,21 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ba8gl"]
 _data = {
-"RESET": SubResource("Animation_s6vra"),
-"fade_in": SubResource("Animation_7o1pr"),
-"fade_out": SubResource("Animation_gfxy4")
+&"RESET": SubResource("Animation_s6vra"),
+&"fade_in": SubResource("Animation_7o1pr"),
+&"fade_out": SubResource("Animation_gfxy4")
 }
 
-[node name="SceneManager" type="CanvasLayer" node_paths=PackedStringArray("anim")]
+[node name="SceneManager" type="CanvasLayer" unique_id=2017998713 node_paths=PackedStringArray("anim")]
 process_mode = 3
 follow_viewport_enabled = true
 script = ExtResource("1_xq8nf")
 anim = NodePath("AnimationPlayer")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_ba8gl")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=23519847]
+libraries/ = SubResource("AnimationLibrary_ba8gl")
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=435585900]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -86,11 +84,13 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Control"]
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=275988521]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -3040.0
+offset_bottom = -1560.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2

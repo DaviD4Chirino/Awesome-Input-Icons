@@ -1,0 +1,1934 @@
+[gd_scene format=3 uid="uid://dw5rtidvsm7tj"]
+
+[ext_resource type="Texture2D" uid="uid://dh81yhjrugc0m" path="res://assets/icons/keyboard_and_mouse/keyboard_a.png" id="1_pkvhk"]
+[ext_resource type="Script" uid="uid://y1upcix6xmua" path="res://dev_display.gd" id="1_xjo8f"]
+[ext_resource type="Texture2D" uid="uid://lojdssq1uqce" path="res://assets/icons/keyboard_and_mouse/keyboard_w.png" id="2_tlnv6"]
+[ext_resource type="Texture2D" uid="uid://b1xp0teq0l6hc" path="res://assets/icons/keyboard_and_mouse/keyboard_e.png" id="3_xjo8f"]
+[ext_resource type="Texture2D" uid="uid://ddbyjdrvmupg8" path="res://assets/icons/keyboard_and_mouse/keyboard_s.png" id="4_fds44"]
+[ext_resource type="Texture2D" uid="uid://dxtnp42ph5vdu" path="res://assets/icons/keyboard_and_mouse/keyboard_o.png" id="5_10685"]
+[ext_resource type="Texture2D" uid="uid://b0mdx75aptb4r" path="res://assets/icons/keyboard_and_mouse/keyboard_m.png" id="6_guq7s"]
+[ext_resource type="Texture2D" uid="uid://cv5upx5ugl6cm" path="res://assets/icons/keyboard_and_mouse/keyboard_i_outline.png" id="7_eos4h"]
+[ext_resource type="Texture2D" uid="uid://bo81ephd12db1" path="res://assets/icons/keyboard_and_mouse/keyboard_n_outline.png" id="8_uaxq2"]
+[ext_resource type="Texture2D" uid="uid://dd6y0k8xiprmx" path="res://assets/icons/keyboard_and_mouse/keyboard_p_outline.png" id="9_fgn8r"]
+[ext_resource type="Texture2D" uid="uid://b58bhygcj0och" path="res://assets/icons/keyboard_and_mouse/keyboard_u_outline.png" id="10_x8btp"]
+[ext_resource type="Texture2D" uid="uid://bu77c6bvvo2dh" path="res://assets/icons/keyboard_and_mouse/keyboard_t_outline.png" id="11_bf5js"]
+[ext_resource type="Texture2D" uid="uid://bl0a2mktfxn2y" path="res://assets/icons/keyboard_and_mouse/keyboard_c_outline.png" id="12_am3kq"]
+[ext_resource type="Texture2D" uid="uid://b44hdv8n5rdo0" path="res://assets/icons/keyboard_and_mouse/keyboard_o_outline.png" id="13_wq0f1"]
+[ext_resource type="Texture2D" uid="uid://dicj7p6sw7qbc" path="res://assets/icons/keyboard_and_mouse/keyboard_s_outline.png" id="14_0q8sf"]
+[ext_resource type="Texture2D" uid="uid://dixxpl4ik0pq6" path="res://assets/icons/xbox/xbox_dpad_down_outline.png" id="15_tlnv6"]
+
+[node name="DevDisplay" type="Control" unique_id=1075389579]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xjo8f")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1596334216]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -152.0
+offset_right = 152.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer" unique_id=1782665465]
+layout_mode = 2
+theme_override_constants/margin_left = 720
+theme_override_constants/margin_right = 720
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/MarginContainer" unique_id=1334593536]
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="ColorRect" type="ColorRect" parent="CenterContainer/MarginContainer/VBoxContainer" unique_id=1868863294]
+z_index = 1
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="CenterContainer/MarginContainer/VBoxContainer" unique_id=398102503]
+z_index = 1
+custom_minimum_size = Vector2(1428, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="CenterContainer/MarginContainer/VBoxContainer" unique_id=1068274024]
+z_index = 1
+custom_minimum_size = Vector2(1428, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+color = Color(0, 0, 0, 1)
+
+[node name="Column" type="VBoxContainer" parent="CenterContainer/MarginContainer" unique_id=1693831721]
+visible = false
+z_index = 1
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Row" type="HBoxContainer" parent="CenterContainer/MarginContainer/Column" unique_id=1580668162]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=1356557748]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("1_pkvhk")
+
+[node name="TextureRect2" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=137464988]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("2_tlnv6")
+
+[node name="TextureRect3" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=733775520]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("3_xjo8f")
+
+[node name="TextureRect4" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=297728674]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("4_fds44")
+
+[node name="TextureRect5" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=545318555]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("5_10685")
+
+[node name="TextureRect6" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=938835954]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("6_guq7s")
+
+[node name="TextureRect7" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row" unique_id=180010926]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("3_xjo8f")
+
+[node name="Row2" type="HBoxContainer" parent="CenterContainer/MarginContainer/Column" unique_id=1747462782]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row2" unique_id=1423399020]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("7_eos4h")
+
+[node name="TextureRect2" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row2" unique_id=1241047900]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("8_uaxq2")
+
+[node name="TextureRect3" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row2" unique_id=944616639]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("9_fgn8r")
+
+[node name="TextureRect4" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row2" unique_id=2089611903]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("10_x8btp")
+
+[node name="TextureRect5" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row2" unique_id=623211335]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("11_bf5js")
+
+[node name="Row3" type="HBoxContainer" parent="CenterContainer/MarginContainer/Column" unique_id=343591058]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row3" unique_id=2071108772]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("7_eos4h")
+
+[node name="TextureRect2" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row3" unique_id=7459678]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("12_am3kq")
+
+[node name="TextureRect3" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row3" unique_id=59718592]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("13_wq0f1")
+
+[node name="TextureRect4" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row3" unique_id=190586677]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("8_uaxq2")
+
+[node name="TextureRect5" type="TextureRect" parent="CenterContainer/MarginContainer/Column/Row3" unique_id=583819597]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("14_0q8sf")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1426664594]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = -70.0
+offset_right = 15.0
+offset_bottom = 230.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 60
+theme_override_constants/v_separation = 60
+columns = 16
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer" unique_id=1026970949]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect2" type="TextureRect" parent="GridContainer" unique_id=1326521815]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect23" type="TextureRect" parent="GridContainer" unique_id=1419225329]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect24" type="TextureRect" parent="GridContainer" unique_id=675770103]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect25" type="TextureRect" parent="GridContainer" unique_id=1909685216]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect26" type="TextureRect" parent="GridContainer" unique_id=1708093296]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect27" type="TextureRect" parent="GridContainer" unique_id=1137837941]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect28" type="TextureRect" parent="GridContainer" unique_id=903738907]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect29" type="TextureRect" parent="GridContainer" unique_id=774818088]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect30" type="TextureRect" parent="GridContainer" unique_id=1266533277]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect31" type="TextureRect" parent="GridContainer" unique_id=794118019]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect32" type="TextureRect" parent="GridContainer" unique_id=749329386]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect33" type="TextureRect" parent="GridContainer" unique_id=1196150889]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect34" type="TextureRect" parent="GridContainer" unique_id=170743150]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect35" type="TextureRect" parent="GridContainer" unique_id=105073324]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect36" type="TextureRect" parent="GridContainer" unique_id=225873302]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect37" type="TextureRect" parent="GridContainer" unique_id=1735315216]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect38" type="TextureRect" parent="GridContainer" unique_id=109924925]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect39" type="TextureRect" parent="GridContainer" unique_id=294165878]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect40" type="TextureRect" parent="GridContainer" unique_id=647274280]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect41" type="TextureRect" parent="GridContainer" unique_id=310236132]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect42" type="TextureRect" parent="GridContainer" unique_id=1753646275]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect43" type="TextureRect" parent="GridContainer" unique_id=102225587]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect44" type="TextureRect" parent="GridContainer" unique_id=1036404813]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect45" type="TextureRect" parent="GridContainer" unique_id=1903506437]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect46" type="TextureRect" parent="GridContainer" unique_id=163106763]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect47" type="TextureRect" parent="GridContainer" unique_id=823114861]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect48" type="TextureRect" parent="GridContainer" unique_id=176333112]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect49" type="TextureRect" parent="GridContainer" unique_id=1813940902]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect50" type="TextureRect" parent="GridContainer" unique_id=1199103335]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect51" type="TextureRect" parent="GridContainer" unique_id=221229542]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect52" type="TextureRect" parent="GridContainer" unique_id=552025824]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect53" type="TextureRect" parent="GridContainer" unique_id=1877960451]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect3" type="TextureRect" parent="GridContainer" unique_id=759457125]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect4" type="TextureRect" parent="GridContainer" unique_id=2056027741]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect5" type="TextureRect" parent="GridContainer" unique_id=1533369355]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect6" type="TextureRect" parent="GridContainer" unique_id=1529350102]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect7" type="TextureRect" parent="GridContainer" unique_id=533764578]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect8" type="TextureRect" parent="GridContainer" unique_id=1511797911]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect9" type="TextureRect" parent="GridContainer" unique_id=236300833]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect10" type="TextureRect" parent="GridContainer" unique_id=794349758]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect11" type="TextureRect" parent="GridContainer" unique_id=1110080506]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect12" type="TextureRect" parent="GridContainer" unique_id=1326733248]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect13" type="TextureRect" parent="GridContainer" unique_id=601308508]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect14" type="TextureRect" parent="GridContainer" unique_id=822500904]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect15" type="TextureRect" parent="GridContainer" unique_id=1303099258]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect16" type="TextureRect" parent="GridContainer" unique_id=1988640955]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect17" type="TextureRect" parent="GridContainer" unique_id=436402162]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect18" type="TextureRect" parent="GridContainer" unique_id=202876062]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect19" type="TextureRect" parent="GridContainer" unique_id=501020139]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect20" type="TextureRect" parent="GridContainer" unique_id=2044478813]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect21" type="TextureRect" parent="GridContainer" unique_id=1533334388]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect22" type="TextureRect" parent="GridContainer" unique_id=149586507]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect54" type="TextureRect" parent="GridContainer" unique_id=377868204]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect55" type="TextureRect" parent="GridContainer" unique_id=753247568]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect56" type="TextureRect" parent="GridContainer" unique_id=1356769474]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect57" type="TextureRect" parent="GridContainer" unique_id=782862242]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect58" type="TextureRect" parent="GridContainer" unique_id=153355063]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect59" type="TextureRect" parent="GridContainer" unique_id=1236988065]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect60" type="TextureRect" parent="GridContainer" unique_id=767264316]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect61" type="TextureRect" parent="GridContainer" unique_id=2080638003]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect62" type="TextureRect" parent="GridContainer" unique_id=1516430277]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect63" type="TextureRect" parent="GridContainer" unique_id=1563602056]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect64" type="TextureRect" parent="GridContainer" unique_id=817569571]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect65" type="TextureRect" parent="GridContainer" unique_id=2090451355]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect66" type="TextureRect" parent="GridContainer" unique_id=248608037]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect67" type="TextureRect" parent="GridContainer" unique_id=1982721109]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect68" type="TextureRect" parent="GridContainer" unique_id=1003621005]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect69" type="TextureRect" parent="GridContainer" unique_id=732846923]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect70" type="TextureRect" parent="GridContainer" unique_id=1330872928]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect71" type="TextureRect" parent="GridContainer" unique_id=1251459608]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect72" type="TextureRect" parent="GridContainer" unique_id=688186074]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect73" type="TextureRect" parent="GridContainer" unique_id=869344074]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect74" type="TextureRect" parent="GridContainer" unique_id=1911161637]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect75" type="TextureRect" parent="GridContainer" unique_id=446890015]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect76" type="TextureRect" parent="GridContainer" unique_id=1058790974]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect77" type="TextureRect" parent="GridContainer" unique_id=1323769478]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect78" type="TextureRect" parent="GridContainer" unique_id=419820340]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect79" type="TextureRect" parent="GridContainer" unique_id=1451529139]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect80" type="TextureRect" parent="GridContainer" unique_id=370962934]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect81" type="TextureRect" parent="GridContainer" unique_id=1351786049]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect82" type="TextureRect" parent="GridContainer" unique_id=2099321168]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect83" type="TextureRect" parent="GridContainer" unique_id=65009945]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect84" type="TextureRect" parent="GridContainer" unique_id=1751106993]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect85" type="TextureRect" parent="GridContainer" unique_id=1374134378]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect86" type="TextureRect" parent="GridContainer" unique_id=1607750590]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect87" type="TextureRect" parent="GridContainer" unique_id=1934404691]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect88" type="TextureRect" parent="GridContainer" unique_id=750713938]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect89" type="TextureRect" parent="GridContainer" unique_id=1788548534]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect90" type="TextureRect" parent="GridContainer" unique_id=1174867386]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect91" type="TextureRect" parent="GridContainer" unique_id=1900069775]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect92" type="TextureRect" parent="GridContainer" unique_id=1618365157]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect93" type="TextureRect" parent="GridContainer" unique_id=103460558]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect94" type="TextureRect" parent="GridContainer" unique_id=1275160687]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect95" type="TextureRect" parent="GridContainer" unique_id=624637355]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect96" type="TextureRect" parent="GridContainer" unique_id=2077966008]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect97" type="TextureRect" parent="GridContainer" unique_id=1139065276]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect98" type="TextureRect" parent="GridContainer" unique_id=1582636384]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect99" type="TextureRect" parent="GridContainer" unique_id=33979736]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect100" type="TextureRect" parent="GridContainer" unique_id=1656541415]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect101" type="TextureRect" parent="GridContainer" unique_id=1656418307]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect102" type="TextureRect" parent="GridContainer" unique_id=2106193518]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect103" type="TextureRect" parent="GridContainer" unique_id=791785163]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect104" type="TextureRect" parent="GridContainer" unique_id=661543518]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect105" type="TextureRect" parent="GridContainer" unique_id=785048770]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect106" type="TextureRect" parent="GridContainer" unique_id=174970440]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect107" type="TextureRect" parent="GridContainer" unique_id=2082942601]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect108" type="TextureRect" parent="GridContainer" unique_id=1658527424]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect109" type="TextureRect" parent="GridContainer" unique_id=1557465824]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect110" type="TextureRect" parent="GridContainer" unique_id=63554573]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect111" type="TextureRect" parent="GridContainer" unique_id=1525407534]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect112" type="TextureRect" parent="GridContainer" unique_id=1030360135]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect113" type="TextureRect" parent="GridContainer" unique_id=704082487]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect114" type="TextureRect" parent="GridContainer" unique_id=1899686951]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect115" type="TextureRect" parent="GridContainer" unique_id=59568231]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect116" type="TextureRect" parent="GridContainer" unique_id=1200624710]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect117" type="TextureRect" parent="GridContainer" unique_id=709555381]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect118" type="TextureRect" parent="GridContainer" unique_id=1498336751]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect119" type="TextureRect" parent="GridContainer" unique_id=139271003]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect120" type="TextureRect" parent="GridContainer" unique_id=1637554791]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect121" type="TextureRect" parent="GridContainer" unique_id=636757335]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect122" type="TextureRect" parent="GridContainer" unique_id=1026371845]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect123" type="TextureRect" parent="GridContainer" unique_id=1001564067]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect124" type="TextureRect" parent="GridContainer" unique_id=145056417]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect125" type="TextureRect" parent="GridContainer" unique_id=424856388]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect126" type="TextureRect" parent="GridContainer" unique_id=510084400]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect127" type="TextureRect" parent="GridContainer" unique_id=1711332226]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect128" type="TextureRect" parent="GridContainer" unique_id=1240396148]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect129" type="TextureRect" parent="GridContainer" unique_id=1634669759]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect130" type="TextureRect" parent="GridContainer" unique_id=614820348]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect131" type="TextureRect" parent="GridContainer" unique_id=585803455]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect132" type="TextureRect" parent="GridContainer" unique_id=1977683768]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect133" type="TextureRect" parent="GridContainer" unique_id=2093731315]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect134" type="TextureRect" parent="GridContainer" unique_id=1224266960]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect135" type="TextureRect" parent="GridContainer" unique_id=1908378043]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect136" type="TextureRect" parent="GridContainer" unique_id=1812755276]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect137" type="TextureRect" parent="GridContainer" unique_id=1544341369]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect138" type="TextureRect" parent="GridContainer" unique_id=437809314]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect139" type="TextureRect" parent="GridContainer" unique_id=733598955]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect140" type="TextureRect" parent="GridContainer" unique_id=116725162]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect141" type="TextureRect" parent="GridContainer" unique_id=1720377343]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect142" type="TextureRect" parent="GridContainer" unique_id=960962096]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect143" type="TextureRect" parent="GridContainer" unique_id=242199137]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect144" type="TextureRect" parent="GridContainer" unique_id=1539975675]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect145" type="TextureRect" parent="GridContainer" unique_id=1251627330]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect146" type="TextureRect" parent="GridContainer" unique_id=2042112571]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect147" type="TextureRect" parent="GridContainer" unique_id=1835176742]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect148" type="TextureRect" parent="GridContainer" unique_id=4517098]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect149" type="TextureRect" parent="GridContainer" unique_id=1440703789]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect150" type="TextureRect" parent="GridContainer" unique_id=1652265366]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect151" type="TextureRect" parent="GridContainer" unique_id=1739962372]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect152" type="TextureRect" parent="GridContainer" unique_id=719919467]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect153" type="TextureRect" parent="GridContainer" unique_id=663996255]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect154" type="TextureRect" parent="GridContainer" unique_id=1848216870]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect155" type="TextureRect" parent="GridContainer" unique_id=1690508129]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect156" type="TextureRect" parent="GridContainer" unique_id=49471411]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect157" type="TextureRect" parent="GridContainer" unique_id=374635417]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect158" type="TextureRect" parent="GridContainer" unique_id=1883707326]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect159" type="TextureRect" parent="GridContainer" unique_id=1144570163]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect160" type="TextureRect" parent="GridContainer" unique_id=1787804361]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect161" type="TextureRect" parent="GridContainer" unique_id=2000549990]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect162" type="TextureRect" parent="GridContainer" unique_id=1682321381]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect163" type="TextureRect" parent="GridContainer" unique_id=1033942969]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect164" type="TextureRect" parent="GridContainer" unique_id=163801672]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect165" type="TextureRect" parent="GridContainer" unique_id=1854342054]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect166" type="TextureRect" parent="GridContainer" unique_id=179046967]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect167" type="TextureRect" parent="GridContainer" unique_id=1555728447]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect168" type="TextureRect" parent="GridContainer" unique_id=1629042821]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect169" type="TextureRect" parent="GridContainer" unique_id=515252164]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect170" type="TextureRect" parent="GridContainer" unique_id=1685598659]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect171" type="TextureRect" parent="GridContainer" unique_id=729663314]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect172" type="TextureRect" parent="GridContainer" unique_id=91783142]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect173" type="TextureRect" parent="GridContainer" unique_id=1543222187]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect174" type="TextureRect" parent="GridContainer" unique_id=1353406743]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect175" type="TextureRect" parent="GridContainer" unique_id=644906931]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect176" type="TextureRect" parent="GridContainer" unique_id=191911587]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect177" type="TextureRect" parent="GridContainer" unique_id=1876539670]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect178" type="TextureRect" parent="GridContainer" unique_id=1285056914]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect179" type="TextureRect" parent="GridContainer" unique_id=1210589593]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect180" type="TextureRect" parent="GridContainer" unique_id=1437465952]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect181" type="TextureRect" parent="GridContainer" unique_id=2042129878]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect182" type="TextureRect" parent="GridContainer" unique_id=96714344]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect183" type="TextureRect" parent="GridContainer" unique_id=1918657834]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect184" type="TextureRect" parent="GridContainer" unique_id=156008802]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect185" type="TextureRect" parent="GridContainer" unique_id=205247972]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect186" type="TextureRect" parent="GridContainer" unique_id=1405371549]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect187" type="TextureRect" parent="GridContainer" unique_id=2128973010]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect188" type="TextureRect" parent="GridContainer" unique_id=1177637406]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect189" type="TextureRect" parent="GridContainer" unique_id=569578999]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect190" type="TextureRect" parent="GridContainer" unique_id=1209902512]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect191" type="TextureRect" parent="GridContainer" unique_id=1332123542]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect192" type="TextureRect" parent="GridContainer" unique_id=1440305132]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect193" type="TextureRect" parent="GridContainer" unique_id=1561850898]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect194" type="TextureRect" parent="GridContainer" unique_id=199302457]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect195" type="TextureRect" parent="GridContainer" unique_id=1625079766]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect196" type="TextureRect" parent="GridContainer" unique_id=912032326]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect197" type="TextureRect" parent="GridContainer" unique_id=1371457290]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect198" type="TextureRect" parent="GridContainer" unique_id=1865791122]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect199" type="TextureRect" parent="GridContainer" unique_id=1506458658]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect200" type="TextureRect" parent="GridContainer" unique_id=608055619]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect201" type="TextureRect" parent="GridContainer" unique_id=590563190]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect202" type="TextureRect" parent="GridContainer" unique_id=1912889682]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect203" type="TextureRect" parent="GridContainer" unique_id=1441338437]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect204" type="TextureRect" parent="GridContainer" unique_id=22678889]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect205" type="TextureRect" parent="GridContainer" unique_id=2080443257]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect206" type="TextureRect" parent="GridContainer" unique_id=1541671682]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect207" type="TextureRect" parent="GridContainer" unique_id=1524590247]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect208" type="TextureRect" parent="GridContainer" unique_id=563277278]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect209" type="TextureRect" parent="GridContainer" unique_id=1918536543]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect210" type="TextureRect" parent="GridContainer" unique_id=247121825]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect211" type="TextureRect" parent="GridContainer" unique_id=2132575512]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect212" type="TextureRect" parent="GridContainer" unique_id=2136836647]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect213" type="TextureRect" parent="GridContainer" unique_id=1497659632]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect214" type="TextureRect" parent="GridContainer" unique_id=605109202]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect215" type="TextureRect" parent="GridContainer" unique_id=476350002]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect216" type="TextureRect" parent="GridContainer" unique_id=1359944241]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect217" type="TextureRect" parent="GridContainer" unique_id=1762105781]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect218" type="TextureRect" parent="GridContainer" unique_id=458332561]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect219" type="TextureRect" parent="GridContainer" unique_id=1070044082]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect220" type="TextureRect" parent="GridContainer" unique_id=1770368800]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect221" type="TextureRect" parent="GridContainer" unique_id=53534406]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect222" type="TextureRect" parent="GridContainer" unique_id=528352992]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect223" type="TextureRect" parent="GridContainer" unique_id=1429110313]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect224" type="TextureRect" parent="GridContainer" unique_id=1914132313]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect225" type="TextureRect" parent="GridContainer" unique_id=125169172]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect226" type="TextureRect" parent="GridContainer" unique_id=2048492016]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect227" type="TextureRect" parent="GridContainer" unique_id=1319464171]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect228" type="TextureRect" parent="GridContainer" unique_id=1278884323]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect229" type="TextureRect" parent="GridContainer" unique_id=1666086938]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect230" type="TextureRect" parent="GridContainer" unique_id=1784653396]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect231" type="TextureRect" parent="GridContainer" unique_id=128676896]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect232" type="TextureRect" parent="GridContainer" unique_id=272715403]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect233" type="TextureRect" parent="GridContainer" unique_id=829339186]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect234" type="TextureRect" parent="GridContainer" unique_id=1224362197]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect235" type="TextureRect" parent="GridContainer" unique_id=293872395]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect236" type="TextureRect" parent="GridContainer" unique_id=1305527323]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect237" type="TextureRect" parent="GridContainer" unique_id=1340910287]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect238" type="TextureRect" parent="GridContainer" unique_id=143232151]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect239" type="TextureRect" parent="GridContainer" unique_id=1559445634]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect240" type="TextureRect" parent="GridContainer" unique_id=1088353271]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect241" type="TextureRect" parent="GridContainer" unique_id=190596914]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect242" type="TextureRect" parent="GridContainer" unique_id=1459871352]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect243" type="TextureRect" parent="GridContainer" unique_id=1725356974]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect244" type="TextureRect" parent="GridContainer" unique_id=1863696394]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect245" type="TextureRect" parent="GridContainer" unique_id=1888440788]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect246" type="TextureRect" parent="GridContainer" unique_id=1432554026]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect247" type="TextureRect" parent="GridContainer" unique_id=2145020199]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect248" type="TextureRect" parent="GridContainer" unique_id=1556081015]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect249" type="TextureRect" parent="GridContainer" unique_id=690677809]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect250" type="TextureRect" parent="GridContainer" unique_id=998912289]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect251" type="TextureRect" parent="GridContainer" unique_id=1824729683]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect252" type="TextureRect" parent="GridContainer" unique_id=218588974]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect253" type="TextureRect" parent="GridContainer" unique_id=1650362877]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect254" type="TextureRect" parent="GridContainer" unique_id=1765176076]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect255" type="TextureRect" parent="GridContainer" unique_id=1741261724]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect256" type="TextureRect" parent="GridContainer" unique_id=243010852]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect257" type="TextureRect" parent="GridContainer" unique_id=1162746456]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect258" type="TextureRect" parent="GridContainer" unique_id=433259049]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect259" type="TextureRect" parent="GridContainer" unique_id=1242669174]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect260" type="TextureRect" parent="GridContainer" unique_id=875047779]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect261" type="TextureRect" parent="GridContainer" unique_id=1098713546]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect262" type="TextureRect" parent="GridContainer" unique_id=1061464866]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect263" type="TextureRect" parent="GridContainer" unique_id=1223187685]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect264" type="TextureRect" parent="GridContainer" unique_id=1617340583]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect265" type="TextureRect" parent="GridContainer" unique_id=923378023]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect266" type="TextureRect" parent="GridContainer" unique_id=541619827]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect267" type="TextureRect" parent="GridContainer" unique_id=1839001762]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect268" type="TextureRect" parent="GridContainer" unique_id=1731296939]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect269" type="TextureRect" parent="GridContainer" unique_id=1761591524]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect270" type="TextureRect" parent="GridContainer" unique_id=1628120672]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect271" type="TextureRect" parent="GridContainer" unique_id=1603775446]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect272" type="TextureRect" parent="GridContainer" unique_id=153331613]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect273" type="TextureRect" parent="GridContainer" unique_id=318244551]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect274" type="TextureRect" parent="GridContainer" unique_id=615071113]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect275" type="TextureRect" parent="GridContainer" unique_id=1934587237]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect276" type="TextureRect" parent="GridContainer" unique_id=526449449]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect277" type="TextureRect" parent="GridContainer" unique_id=270364871]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect278" type="TextureRect" parent="GridContainer" unique_id=38441212]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect279" type="TextureRect" parent="GridContainer" unique_id=1976968207]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect280" type="TextureRect" parent="GridContainer" unique_id=1653160406]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect281" type="TextureRect" parent="GridContainer" unique_id=1053719526]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect282" type="TextureRect" parent="GridContainer" unique_id=361429274]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect283" type="TextureRect" parent="GridContainer" unique_id=1659220027]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect284" type="TextureRect" parent="GridContainer" unique_id=1294576144]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect285" type="TextureRect" parent="GridContainer" unique_id=596648602]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect286" type="TextureRect" parent="GridContainer" unique_id=500827094]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect287" type="TextureRect" parent="GridContainer" unique_id=1731819836]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect288" type="TextureRect" parent="GridContainer" unique_id=1936240646]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="TextureRect289" type="TextureRect" parent="GridContainer" unique_id=1431531188]
+self_modulate = Color(1, 1, 1, 0.78431374)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+texture = ExtResource("15_tlnv6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=30767581]
+z_index = -8
+z_as_relative = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
