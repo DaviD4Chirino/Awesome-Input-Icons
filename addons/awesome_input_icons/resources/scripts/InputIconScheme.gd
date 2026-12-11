@@ -298,12 +298,14 @@ func generate_presets_button() -> void:
 
 	# if not Engine.is_editor_hint():
 	# 	return
-
 	keyboard = populate_key_icons(keys, KeyIcon.InputTypes.KEYBOARD)
 	mouse = populate_key_icons(mouse_buttons, KeyIcon.InputTypes.MOUSE)
 	joy = populate_key_icons(joy_buttons, KeyIcon.InputTypes.JOY)
 	joy_axis = populate_key_icons_for_axis(joy_axis_buttons, KeyIcon.InputTypes.JOY_AXIS)
-	mouse_motions = populate_key_icons_for_axis(mouse_motion_directions, KeyIcon.InputTypes.MOUSE_MOTION)
+	mouse_motions = populate_key_icons_for_axis(
+		mouse_motion_directions,
+		KeyIcon.InputTypes.MOUSE_MOTION,
+	)
 
 
 func populate_key_icons(array: Array, type: KeyIcon.InputTypes) -> Array[KeyIcon]:
@@ -367,14 +369,14 @@ func get_key_icon(keycode: int, type: KeyIcon.InputTypes) -> KeyIcon:
 	return null
 
 
-func get_key_icon_by_axis(axis: int, axis_value: float):
+func get_key_icon_by_axis(axis: int, axis_value: float) -> KeyIcon:
 	for key_icon in joy_axis:
 		if key_icon.keycode == axis and is_equal_approx(key_icon.axis_value, signf(axis_value)):
 			return key_icon
 	return null
 
 
-func get_key_icon_by_relative_motion(relative: Vector2i):
+func get_key_icon_by_relative_motion(relative: Vector2i) -> KeyIcon:
 	var axis_index := -1
 
 	if abs(relative.x) > abs(relative.y):
@@ -383,7 +385,10 @@ func get_key_icon_by_relative_motion(relative: Vector2i):
 		axis_index = Vector2.AXIS_Y
 
 	for key_icon in mouse_motions:
-		if key_icon.keycode == axis_index and is_equal_approx(key_icon.axis_value, signf(relative[axis_index])):
+		if (
+			key_icon.keycode == axis_index
+			and is_equal_approx(key_icon.axis_value, signf(relative[axis_index]))
+		):
 			return key_icon
 	return null
 

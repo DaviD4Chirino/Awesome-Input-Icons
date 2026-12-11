@@ -4,20 +4,19 @@ class_name InputIcon
 ## NOTE: Since for now the configuration only contains the scheme,
 ## in the future you can add more things to the configuration.
 static var configuration: InputIconConfiguration = \
-load("res://addons/awesome_input_icons/input_icon_configuration.tres")
+		load("res://addons/awesome_input_icons/input_icon_configuration.tres")
 
 
 ## The main function, give it an action in your [param InputMap] and a optional
 ## event index, it returns you a [param Texture2D] that represents the icon
 static func get_icon(
-		action: StringName,
-		event_index: int = 0,
+	action: StringName,
+	event_index: int = 0,
 	## If no icon is found, it will return this texture
-		fallback_texture: Texture2D = null,
+	fallback_texture: Texture2D = null,
 ) -> Texture2D:
 	# To put it simply: we isolate the [class InputEvent]
 	# and call [function get_icon_by_event]
-
 	var events: Array[InputEvent] = _get_events(action)
 
 	if events.is_empty():
@@ -64,9 +63,11 @@ static func get_icon_by_event(event: InputEvent) -> Texture2D:
 		"InputEventJoypadButton":
 			icon = scheme.get_key_icon(event.button_index, KeyIcon.InputTypes.JOY).icon
 		"InputEventJoypadMotion":
-			icon = scheme.get_key_icon_by_axis(event.axis, event.axis_value).icon
+			var key_icon := scheme.get_key_icon_by_axis(event.axis, event.axis_value)
+			icon = key_icon.icon if key_icon != null else null
 		"InputEventMouseMotion":
-			icon = scheme.get_key_icon_by_relative_motion(event.relative).icon
+			var key_icon := scheme.get_key_icon_by_relative_motion(event.relative)
+			icon = key_icon.icon if key_icon != null else null
 		_:
 			printerr("Unsupported event type: " + str(event))
 
